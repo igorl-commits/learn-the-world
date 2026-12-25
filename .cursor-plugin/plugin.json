@@ -1,7 +1,7 @@
 {
   "name": "learn-the-world",
-  "version": "1.0.0",
-  "description": "Personal virtual academy with custom topics or career paths, Page-based micro-lessons (1-line links, no chat spam), custom-sized quizzes, and spaced-repetition intervals. Every lesson ends with verified sources and credibility scores plus a brutal fact-check.",
+  "version": "1.1.0",
+  "description": "Personal virtual academy with custom topics or career paths. Asks for a starting level, tracks progress, and adapts difficulty. Page-based micro-lessons (1-line links, no chat spam) with visual aids and verified Watch & See videos, custom-sized quizzes, and spaced-repetition intervals. Every lesson ends with verified sources and credibility scores plus a brutal fact-check.",
   "author": {
     "name": "igorl-commits",
     "url": "https://github.com/igorl-commits"

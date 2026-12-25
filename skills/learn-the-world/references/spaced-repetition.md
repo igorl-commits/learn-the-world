@@ -30,11 +30,13 @@ Set `next_review_at` = quiz date + `ladder_days[interval_index]` days, using the
 - `streak.current_days` increases by 1 when the previous streak day was yesterday, resets to 1 after a gap, and stays the same on a second activity the same day.
 - `streak.best_days` keeps the highest value of `streak.current_days`.
 
+Level tracking and adaptation live in the per-path `progress` object, described in `adaptive-progress.md`. A state file with `"version": 1` is migrated as described there.
+
 ## State schema: `~/.learn-the-world/state.json`
 
 ```json
 {
-  "version": 1,
+  "version": 2,
   "created_at": "2026-12-25T10:00:00+00:00",
   "updated_at": "2026-12-25T10:00:00+00:00",
   "timezone": "Europe/Dublin",
@@ -98,6 +100,12 @@ Set `next_review_at` = quiz date + `ladder_days[interval_index]` days, using the
       ]
     }
   ],
+  "progress": {
+    "electrician": {
+      "current_level": "beginner",
+      "starting_level": "beginner"
+    }
+  },
   "streak": {
     "current_days": 1,
     "best_days": 1,
@@ -119,3 +127,4 @@ Set `next_review_at` = quiz date + `ladder_days[interval_index]` days, using the
 - `topics[].lessons[].kind`: `lesson` or `refresher`.
 - `topics[].next_review_at`: local date (`YYYY-MM-DD`), or `null` before the first lesson.
 - Custom topics use `"path_id": null`.
+- `progress`: per-path learner progress. The full schema is in `adaptive-progress.md`. The example above shows only the level fields.
