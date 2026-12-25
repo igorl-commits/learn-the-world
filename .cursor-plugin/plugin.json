@@ -1,0 +1,23 @@
+{
+  "name": "learn-the-world",
+  "version": "1.0.0",
+  "description": "Personal virtual academy with custom topics or career paths, Page-based micro-lessons (1-line links, no chat spam), custom-sized quizzes, and spaced-repetition intervals. Every lesson ends with verified sources and credibility scores plus a brutal fact-check.",
+  "author": {
+    "name": "igorl-commits",
+    "url": "https://github.com/igorl-commits"
+  },
+  "repository": "https://github.com/igorl-commits/learn-the-world",
+  "license": "MITNC-1.0",
+  "keywords": [
+    "learning",
+    "spaced-repetition",
+    "academy",
+    "quizzes",
+    "education",
+    "study",
+    "grok-bot",
+    "cursor-plugin",
+    "fact-checking",
+    "sources"
+  ]
+}
